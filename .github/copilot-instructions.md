@@ -10,6 +10,16 @@ If those shared files are not visible, stop and tell the user rather than guessi
 
 Everything below is specific to this repository.
 
+## MAUI Fixture Package Hold
+
+- Keep `Microsoft.Maui.Controls` on the stable 10.x line (currently `10.0.120`) while the
+  fixture and the public MAUI workflow defaults target .NET 10. Version `11.0.10` fails
+  with MA003 because it requires MAUI workload 11, whereas the .NET 10 target restores
+  workload 10 ([compatibility failure](https://github.com/f2calv/gha-workflows/pull/139)).
+- Reassess the major ceiling only in a dedicated, approved .NET 11 fixture migration with
+  Android and Windows builds and SonarQube analysis passing. Preserve public `@v1`
+  defaults; changing callers' default target frameworks requires separate compatibility review.
+
 ## Workflow Diagram Conventions
 
 Beyond the shared Mermaid guidance in `markdown.instructions.md`:

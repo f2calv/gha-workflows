@@ -27,7 +27,7 @@ The build job uses checkout and uv setup; validation commands run inside the job
 graph LR
     workflow(["_app-build-python"]) --> build["app-build-python"]
     build --> checkout["actions/checkout@v7"]
-    build --> uv["astral-sh/setup-uv@v10.3.3"]
+    build --> uv["astral-sh/setup-uv@v10.4.0"]
     click checkout href "https://github.com/actions/checkout" "Open checkout" _blank
     click uv href "https://github.com/astral-sh/setup-uv" "Open setup-uv" _blank
 ```
