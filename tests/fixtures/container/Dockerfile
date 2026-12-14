@@ -2,7 +2,7 @@
 # architectures; it is built and smoke-tested but never published.
 # Profile: sample
 
-FROM alpine:3.24 AS final
+FROM alpine:3.25 AS final
 
 ARG VERSION=0.0.0
 
